@@ -12,3 +12,5 @@
 | **Peso**    | *24 kg*    |
 | **Altura** | *0,8 m*      | 
 
+**Debilidades y Resistencias**
+
