@@ -5,3 +5,9 @@
 
 [*Video*](https://www.youtube.com/watch?v=PxWQaC2NFx0)
 
+| **Datos** |            |
+| ------------- |:-------------:| 
+| **Habilidad**     | *Fuga/Velo Pastel* | 
+| **Peso**    | *24 kg*    |
+| **Altura** | *0,8 m*      | 
+
