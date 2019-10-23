@@ -13,4 +13,4 @@
 | **Altura** | *0,8 m*      | 
 
 **Debilidades y Resistencias**
-
+!(https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/05/latest/20120121203527/X4.png/25px-X4.png)
