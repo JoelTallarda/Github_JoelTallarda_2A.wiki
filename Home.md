@@ -16,7 +16,7 @@
 
 * ![Imagen](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/05/latest/20120121203527/X4.png/25px-X4.png) Ninguno
 * ![Imagen](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/a/a8/latest/20120121203511/X2.png/25px-X2.png) Bicho, Fantasma, Siniestro
-* Daño Neutro:
+* Daño Neutro: Acero, Agua, Dragón, Eléctrico, Fuego, Hada, Hielo, Normal, Planta, Roca, Tierra, Veneno, Volador
 * ![Imagen](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/1/12/latest/20120122020645/1-2.png/25px-1-2.png) Lucha, Psíquico
 * ![Imagen](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/00/latest/20120121203442/1-4.png/25px-1-4.png) Ninguno
 * ![Imagen](https://images.wikidexcdn.net/mwuploads/wikidex/thumb/d/d0/latest/20120121203545/X0.png/25px-X0.png) Ninguno
