@@ -7,7 +7,8 @@
 
 | **Datos** |            |
 | ------------- |:-------------:| 
-| **Habilidad**     | *Fuga/Velo Pastel* | 
+| **Tipo**     | *Psíquico* | 
+| **Habilidad**     | *Fuga / Velo Pastel* | 
 | **Peso**    | *24 kg*    |
 | **Altura** | *0,8 m*      | 
 
