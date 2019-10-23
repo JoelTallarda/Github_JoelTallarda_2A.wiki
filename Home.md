@@ -1,7 +1,7 @@
 ## Ponyta Galar
 ![Imagen](https://images.wikidexcdn.net/mwuploads/wikidex/4/4e/latest/20191009134017/Ponyta_de_Galar.png)
 
-[Video](https://www.youtube.com/watch?v=PxWQaC2NFx0)
-
 > Los Ponyta de Galar se han avistado en cierto bosque de Galar desde tiempos inmemoriales. Se dice que estuvieron expuestos a la rebosante energía vital del bosque a lo largo de muchas generaciones, y por ello han adquirido un aspecto único en esta región. El Ponyta de Galar es capaz de absorber la energía vital del ambiente que lo rodea y almacenarla en su crin. Se ve que la crin de Ponyta se vuelve más colorida e incluso emite destellos cuando hay mucha energía a su alrededor. 
+
+[Video](https://www.youtube.com/watch?v=PxWQaC2NFx0)
 
